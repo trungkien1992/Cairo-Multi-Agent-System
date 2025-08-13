@@ -1,0 +1,40 @@
+# Cairo Multi-Agent System Dependencies
+# ====================================
+
+# Core UMAS Dependencies
+redis>=4.0.0
+websockets>=10.0
+aiohttp>=3.8.0
+prometheus_client>=0.14.0
+
+# Data Processing
+numpy>=1.21.0
+pandas>=1.3.0
+
+# Graph and Knowledge Management  
+networkx>=2.6.0
+sqlite3  # Built-in Python module
+
+# Async and Concurrency
+asyncio  # Built-in Python module
+
+# JSON and Data Serialization
+json  # Built-in Python module
+pickle  # Built-in Python module
+
+# File and Path Management
+pathlib  # Built-in Python module
+
+# Date and Time
+datetime  # Built-in Python module
+
+# Type Hints
+typing  # Built-in Python module
+
+# Development and Testing
+pytest>=6.0.0
+pytest-asyncio>=0.18.0
+
+# Optional: Enhanced Features
+# starknet-py>=0.15.0  # For Starknet integration
+# cairo-lang>=0.10.0   # For Cairo compilation
